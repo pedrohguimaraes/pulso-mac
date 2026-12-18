@@ -1,0 +1,39 @@
+PULSO 1.0  •  macOS 13 ou posterior
+Apple Silicon e Intel
+
+INSTALAÇÃO
+
+1. Arraste Pulso para a pasta Aplicativos.
+2. Ejete o disco Pulso e abra o app pela pasta Aplicativos.
+3. Procure CPU, GPU e RAM na barra de menus, perto do relógio.
+   O Pulso funciona na barra de menus e não aparece no Dock.
+
+O pacote foi compilado localmente com assinatura ad hoc, sem certificado
+Developer ID e sem autenticação da Apple. O macOS pode bloquear a abertura.
+Confirme a origem do arquivo com quem o enviou e consulte a orientação
+da Apple antes de decidir se deseja abri-lo.
+https://support.apple.com/pt-br/102445
+
+COMO USAR
+
+Clique nos indicadores para ver os gráficos do último minuto, o estado
+térmico, a pressão de memória, o swap e os processos que mais consomem
+CPU e memória. A leitura de CPU por aplicativo leva alguns segundos.
+
+Os percentuais da barra refletem o Mac inteiro. No ranking por aplicativo,
+100% de CPU equivale a um núcleo. A soma da memória dos processos pode
+ultrapassar a RAM física. A leitura da GPU depende do modelo e do driver.
+Se aparecer um traço, escolha o modo CPU e RAM na engrenagem.
+
+Clique com o botão direito nos indicadores ou use a engrenagem para
+configurar a barra, iniciar ao fazer login ou sair do Pulso.
+
+PRIVACIDADE
+
+As métricas são processadas no próprio Mac. O Pulso não as envia a um
+servidor. O histórico dos gráficos fica em memória até sair do app.
+
+PARA REMOVER
+
+Se ativou o início automático, desmarque a opção. Selecione Sair do Pulso
+e mova o app da pasta Aplicativos para a Lixeira.
